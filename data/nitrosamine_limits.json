@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T09:21:16+00:00",
+  "generated_at": "2026-11-29T09:16:37+00:00",
   "disclaimer": "本数据库用于研发和法规检索辅助。AI为每日可接受摄入量，ppm必须按最大日剂量换算；申报和放行前应打开监管机构原始文件核验。",
   "source_status": {
     "EMA": {
@@ -19,17 +19,18 @@
       "version": "FDA online AI tables; 295 regular rows; 9 interim rows",
       "updated": "2026-09-24",
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cder-nitrosamine-impurity-acceptable-intake-limits",
-      "mode": "Tables 1, 2 and 3"
+      "mode": "previous data retained; refresh failed: HTTPError: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html"
     },
     "TGA": {
       "version": "Established acceptable intake list; page updated 2026-01-29",
       "updated": "2026-01-29",
       "url": "https://www.tga.gov.au/safety/safety-monitoring-and-information/nitrosamine-impurities-medicines/established-acceptable-intake-nitrosamines-medicines",
-      "mode": "previous data retained; refresh failed: RuntimeError: TGA page unavailable: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=35); CSV unavailable: No recent TGA CSV URL was found; https://www.tga.gov.au/sites/default/files/2026-11/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=20); https://www.tga.gov.au/sites/default/files/2026-10/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=20); https://www.tga.gov.au/sites/default/files/2026-09/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=20); https://www.tga.gov.au/sites/default/files/2026-08/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=14.770895474499994); https://www.tga.gov.au/sites/default/files/2026-07/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=7.321357712999998); https://www.tga.gov.au/sites/default/files/2026-06/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=3.6382579695000032); https://www.tga.gov.au/sites/default/files/2026-05/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=1.7015584954999952); https://www.tga.gov.au/sites/default/files/2026-04/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=0.8283384255000072); CSV search time budget exhausted"
+      "mode": "previous data retained; refresh failed: RuntimeError: TGA page unavailable: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=35); CSV unavailable: No recent TGA CSV URL was found; https://www.tga.gov.au/sites/default/files/2026-11/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=20); https://www.tga.gov.au/sites/default/files/2026-10/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=20); https://www.tga.gov.au/sites/default/files/2026-09/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=20); https://www.tga.gov.au/sites/default/files/2026-08/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=14.790013655000024); https://www.tga.gov.au/sites/default/files/2026-07/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=7.3703032480000275); https://www.tga.gov.au/sites/default/files/2026-06/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=3.6666216125000233); https://www.tga.gov.au/sites/default/files/2026-05/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=1.8217812555000137); https://www.tga.gov.au/sites/default/files/2026-04/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=0.9021392205000041); CSV search time budget exhausted"
     }
   },
   "refresh_errors": {
-    "TGA": "RuntimeError: TGA page unavailable: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=35); CSV unavailable: No recent TGA CSV URL was found; https://www.tga.gov.au/sites/default/files/2026-11/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=20); https://www.tga.gov.au/sites/default/files/2026-10/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=20); https://www.tga.gov.au/sites/default/files/2026-09/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=20); https://www.tga.gov.au/sites/default/files/2026-08/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=14.770895474499994); https://www.tga.gov.au/sites/default/files/2026-07/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=7.321357712999998); https://www.tga.gov.au/sites/default/files/2026-06/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=3.6382579695000032); https://www.tga.gov.au/sites/default/files/2026-05/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=1.7015584954999952); https://www.tga.gov.au/sites/default/files/2026-04/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=0.8283384255000072); CSV search time budget exhausted"
+    "FDA": "HTTPError: 404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html",
+    "TGA": "RuntimeError: TGA page unavailable: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=35); CSV unavailable: No recent TGA CSV URL was found; https://www.tga.gov.au/sites/default/files/2026-11/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=20); https://www.tga.gov.au/sites/default/files/2026-10/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=20); https://www.tga.gov.au/sites/default/files/2026-09/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=20); https://www.tga.gov.au/sites/default/files/2026-08/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=14.790013655000024); https://www.tga.gov.au/sites/default/files/2026-07/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=7.3703032480000275); https://www.tga.gov.au/sites/default/files/2026-06/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=3.6666216125000233); https://www.tga.gov.au/sites/default/files/2026-05/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=1.8217812555000137); https://www.tga.gov.au/sites/default/files/2026-04/Established_acceptable_intake_for_nitrosamines.csv: ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=0.9021392205000041); CSV search time budget exhausted"
   },
   "records": [
     {
@@ -7115,16 +7116,6 @@
           "status": "numeric",
           "source_table": "Health Canada Appendix 1"
         },
-        "TGA": {
-          "ai_ng_day": 26.5,
-          "ai_display": "26.5",
-          "cpca_category": "",
-          "basis": "Established AI",
-          "publication_date": "2022-07-20",
-          "source_url": "https://www.tga.gov.au/safety/safety-monitoring-and-information/nitrosamine-impurities-medicines/established-acceptable-intake-nitrosamines-medicines",
-          "source_version": "Last updated 2026-01-29",
-          "status": "numeric"
-        },
         "FDA": {
           "ai_ng_day": 26.5,
           "ai_display": "26.5",
@@ -7135,6 +7126,16 @@
           "source_version": "Guidance-derived reference",
           "status": "reference",
           "source_table": "FDA guidance-derived reference"
+        },
+        "TGA": {
+          "ai_ng_day": 26.5,
+          "ai_display": "26.5",
+          "cpca_category": "",
+          "basis": "Established AI",
+          "publication_date": "2022-07-20",
+          "source_url": "https://www.tga.gov.au/safety/safety-monitoring-and-information/nitrosamine-impurities-medicines/established-acceptable-intake-nitrosamines-medicines",
+          "source_version": "Last updated 2026-01-29",
+          "status": "numeric"
         }
       },
       "special_limits": []
